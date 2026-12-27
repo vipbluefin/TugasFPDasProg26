@@ -1,0 +1,5 @@
+Semen|Semen Gresik|Semen untuk konstruksi|55000
+Cat|Dulux|Cat tembok interior|150000
+Keramik|Roman|Keramik lantai 40x40|85000
+Sanitasi|Closet Duduk|Closet kamar mandi|750000
+Elektronik|Lampu LED|Lampu LED 12W untuk penerangan|20000
