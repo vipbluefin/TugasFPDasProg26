@@ -386,7 +386,7 @@ int main(){
     menuUtama();
 
     system("cls");
-    printf("Terima kasih telah menggunakan program!\n");
+    printf("Terima kasih telah menggunakan aplikasi!\n");
 
     return 0;
 }
